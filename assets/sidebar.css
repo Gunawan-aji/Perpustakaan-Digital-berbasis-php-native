@@ -1,0 +1,66 @@
+:root {
+  --primary: #0f172a;
+  --accent: #3b82f6;
+  --sidebar-width: 260px;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  position: fixed;
+  background: var(--primary);
+  color: white;
+  padding: 24px;
+  z-index: 100;
+}
+
+.main-content {
+  margin-left: var(--sidebar-width);
+  padding: 40px;
+}
+
+.nav-link {
+  color: #94a3b8;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--accent);
+}
+
+.nav-link i {
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+/* Card Admin */
+.admin-card {
+  border: none;
+  border-radius: 24px;
+  padding: 24px;
+  background: #fff;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.icon-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
